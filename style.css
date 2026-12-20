@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+body{margin:0;background:#FFFAF5;color:#30231D;font:17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+header{background:#FFE6D2;border-radius:0 0 32px 32px;padding:32px 24px}
+main,.in{max-width:640px;margin:0 auto}
+main{padding:24px}
+.in{display:flex;align-items:center;gap:20px}
+.in img{width:72px;height:72px;border-radius:18px}
+h1{font-size:30px;line-height:1.2;margin:0}
+h2{font-size:20px;margin:32px 0 4px}
+p{margin:8px 0}
+a{color:#A84924}
+.muted{color:#705D52}
